@@ -1,14 +1,5 @@
 # About Quickiebase
 
-Installing software -- such as a database -- shouldn't be more complicated than a simple command-line 
-command such as:
-
-    $ sudo apt-get install thepackage
-
-or, within Python:
-
-    $ pip install thepackage
-
 
 ## Why the name?
 
