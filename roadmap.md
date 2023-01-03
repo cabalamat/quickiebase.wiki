@@ -63,3 +63,7 @@ In phase 3 we build a standalone Quickiebase server. Since in Phase 2 we build a
 in phase 3 we'll build a server that acts as a CouchDB server. Thus, a Quickiebase client will be able to talk to a Quickiebase server.
 
 
+## See also
+
+* [Quickiebase home page](Home)
+

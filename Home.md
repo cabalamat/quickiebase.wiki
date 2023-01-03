@@ -1,5 +1,6 @@
 # About Quickiebase
 
+Quickiebase is (or rather, will be, once it's done) a pure-Python NoSQL database with a similar API to MongoDB.
 
 ## Why Quickiebase?
 
