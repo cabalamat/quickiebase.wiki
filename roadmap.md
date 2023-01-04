@@ -3,6 +3,11 @@
 
 Quickiebase will be developed in stages. Here is the roadmap.
 
+## Phase 0
+
+Phase zero consists of implementing a RAM-based database (in `ramdb.py`). This stores its data in memory, which has the obvious 
+drawback that all the data is lost once the process stops running. So phaee 0 doesn't produce a usable library, **but** it does
+produce a foundation on which we can build.
 
 ## Phase 1
 
