@@ -1,6 +1,6 @@
 # About Quickiebase
 
-Quickiebase is (or rather, will be, once it's done) a pure-Python NoSQL database with a similar API to MongoDB.
+Quickiebase (abbreviated **QB**) is (or rather, will be, once it's done) a pure-Python NoSQL database with a similar API to MongoDB.
 
 ## Why Quickiebase?
 
@@ -17,3 +17,7 @@ I'm also mindful that MongoDB stopped being open source with its Server Side Pub
 ## Quickiebase roadmap
 
 Quickiebase will be [developed in stages](roadmap).
+
+## See also
+
+* [Program documentation](program_documentation) documents the internals of the QB program (as opposed to its external interface)
